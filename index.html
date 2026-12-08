@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventora - Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2 class="logo">EVENTORA</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#about">About</a>
+            <a href="#register">Register</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO EVENTORA</p>
+            <h1>Discover. Connect. Celebrate.</h1>
+            <p>Find exciting events and make unforgettable memories.</p>
+            <a href="#events" class="btn">Explore Events</a>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events">
+        <h2>Upcoming Events</h2>
+        <p class="subtitle">Explore our exciting upcoming events</p>
+
+        <div class="event-container">
+
+            <div class="event-card">
+                <div class="event-icon">💻</div>
+                <h3>Tech Innovation Summit</h3>
+                <p class="date">15 December 2026</p>
+                <p>Explore the latest technology and innovations.</p>
+                <button class="event-btn" data-event="Tech Innovation Summit">
+                    Register Now
+                </button>
+            </div>
+
+            <div class="event-card">
+                <div class="event-icon">🎨</div>
+                <h3>Creative Design Workshop</h3>
+                <p class="date">20 December 2026</p>
+                <p>Learn creative design and UI/UX skills.</p>
+                <button class="event-btn" data-event="Creative Design Workshop">
+                    Register Now
+                </button>
+            </div>
+
+            <div class="event-card">
+                <div class="event-icon">🚀</div>
+                <h3>Startup Meetup</h3>
+                <p class="date">25 December 2026</p>
+                <p>Connect with innovators and entrepreneurs.</p>
+                <button class="event-btn" data-event="Startup Meetup">
+                    Register Now
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Eventora</h2>
+        <p>
+            Eventora is an event registration platform that helps people
+            discover upcoming events and register easily.
+            Join us to learn, connect and explore new opportunities.
+        </p>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register">
+        <h2>Event Registration</h2>
+        <p class="subtitle">Fill in your details to register</p>
+
+        <div class="form-container">
+            <form id="registrationForm">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9]{10}" maxlength="10" required>
+
+                <label for="event">Select Event</label>
+                <select id="event" required>
+                    <option value="">Choose an event</option>
+                    <option>Tech Innovation Summit</option>
+                    <option>Creative Design Workshop</option>
+                    <option>Startup Meetup</option>
+                </select>
+
+                <button type="submit" class="submit-btn">
+                    Submit Registration
+                </button>
+
+            </form>
+
+            <div id="successMessage"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>EVENTORA</h3>
+        <p>Discover Events. Create Memories.</p>
+        <p>© 2026 Eventora. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
